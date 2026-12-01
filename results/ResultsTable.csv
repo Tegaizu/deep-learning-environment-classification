@@ -1,0 +1,8 @@
+Model,BestValidationAccuracy,TestAccuracy
+Scratch CNN,85.16,70.7
+SqueezeNet,84.84,73.3149931224209
+NASNet-Large,68.06,77.3039889958735
+SqueezeNet Features + LDA,90,65.474552957359
+SqueezeNet Features + QDA,90,72.3521320495186
+NASNet Features + LDA,90,67.9504814305364
+NASNet Features + QDA,90,73.0398899587345

@@ -1,0 +1,37 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+*.mex*
+*.slxc
+slprj/
+
+# Datasets
+/data/*
+!/data/README.md
+
+# Large trained networks
+net1NASNet.mat
+netNASNet.mat
+
+# Compressed archives
+*.rar
+*.zip
+*.7z
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+# Trained model checkpoints
+/models/*.mat
+# Fitted discriminant classifiers
+/results/resultsNASNetFeatures.mat
+/results/resultsSqueezeLDA.mat
+/results/resultsSqueezeQDA.mat
